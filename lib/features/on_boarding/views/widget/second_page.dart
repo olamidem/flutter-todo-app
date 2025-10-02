@@ -16,9 +16,9 @@ class SecondPage extends StatelessWidget {
         WhiteSpace(height: 50),
         RoundButton(
           onPressed: () {
-            Navigator.of(
-              context,
-            ).push(MaterialPageRoute(builder: (_) => SignInScreen()));
+            Navigator.of(context).pushReplacement(
+              MaterialPageRoute(builder: (_) => SignInScreen()),
+            );
           },
           text: 'Login with phone',
         ),

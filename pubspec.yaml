@@ -38,6 +38,9 @@ dependencies:
   google_fonts: ^6.3.2
   flutter_vector_icons: ^2.0.0
   smooth_page_indicator: ^1.2.1
+  pinput: ^5.0.2
+  firebase_core: ^4.1.1
+  firebase_auth: ^6.1.0
 
 dev_dependencies:
   flutter_test:
