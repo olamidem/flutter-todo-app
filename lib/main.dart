@@ -29,8 +29,9 @@ class MyApp extends StatelessWidget {
           darkTheme: ThemeData(
             colorScheme: defaultDarkColorScheme,
             scaffoldBackgroundColor: AppColors.darkBackground,
+            useMaterial3: true,
           ),
-         
+          debugShowCheckedModeBanner: false,
           home: OnBoardingScreen(),
         );
       },

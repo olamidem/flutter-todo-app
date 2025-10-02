@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_vector_icons/flutter_vector_icons.dart';
 import 'package:todo_app/core/common/widget/fading_text.dart';
-import 'package:todo_app/core/common/widget/white_space.dart';
 import 'package:todo_app/core/res/app_colors.dart';
 import 'package:smooth_page_indicator/smooth_page_indicator.dart';
 import 'package:todo_app/features/on_boarding/views/widget/first_page.dart';
