@@ -23,6 +23,7 @@ class OtpVerificationScreen extends StatelessWidget {
                 length: 6,
                 onCompleted: (pin) {
                   //!! Todo(Verify-OTP): send OTP to firebase for verification
+                  
                 },
                 defaultPinTheme: PinTheme(
                   padding: EdgeInsets.symmetric(horizontal: 20, vertical: 16),

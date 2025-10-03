@@ -3,7 +3,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:todo_app/core/res/app_colors.dart';
 
 class RoundButton extends StatelessWidget {
-  const RoundButton({super.key, required this.onPressed, required this.text});
+  const RoundButton({super.key, this.onPressed, required this.text});
 
   // final void Function() onPressed;
   final VoidCallback? onPressed;
